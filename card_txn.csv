@@ -1,0 +1,16 @@
+txn_id,customer_id,amount,merchant_category,channel,is_fraud,hour
+T001,C07,4849.85,Travel,Online,0,23
+T002,C04,4163.89,Clothing,POS,0,12
+T003,C08,1069.57,Clothing,Online,0,8
+T004,C05,917.31,Grocery,POS,1,14
+T005,C07,925.19,Travel,Mobile,0,12
+T006,C03,1528.17,Restaurant,Mobile,0,0
+T007,C07,2628.53,Travel,Online,1,6
+T008,C08,2165.41,Restaurant,Mobile,0,8
+T009,C05,1463.23,Grocery,Mobile,0,23
+T010,C04,3063.15,Electronics,POS,0,0
+T011,C08,706.07,Clothing,Online,0,11
+T012,C08,1467.8,Grocery,POS,1,7
+T013,C03,1838.15,Clothing,POS,1,23
+T014,C06,2285.79,Electronics,POS,0,10
+T015,C05,3928.03,Electronics,POS,0,18
